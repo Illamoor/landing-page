@@ -1,0 +1,63 @@
+* { border: 1px solid red; }
+
+.page {
+ padding: 10px;
+
+
+}
+
+img {
+display: flex;
+width: 400px;
+height: 200px;
+border-radius: 15px;
+border: 2px solid green;
+padding: 2px;
+background-color: green;
+}
+
+.header {
+background-color: darkblue;
+color: white;
+padding: 0;
+
+}
+
+img {
+display: flex;
+width: 500px;
+border-radius: 15px;
+border: 2px solid green;
+padding: 2px;
+background-color: green;
+}
+
+.top {
+display: flex;
+justify-content: space-between;
+align-items: flex-start;
+width: 100%;
+}
+
+.top ul {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    margin: 0;     
+    padding: 5px;    
+
+}
+
+.top h4 {
+margin: 0;
+padding: 5px;
+}
+
+.sign-up button {
+background-color: aqua;
+border: 1px solid black;
+
+
+}
+
+
