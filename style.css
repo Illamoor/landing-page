@@ -1,8 +1,6 @@
-* { border: 1px solid red; }
 
-.page {
- padding: 10px;
-}
+
+
 
 /*part 1*/
 
@@ -92,6 +90,7 @@ color: #F6F5F3;
 display: flex;
 justify-content: center;
 color: #0B5351;
+margin-top: 40px;
 }
 
 img {
@@ -137,7 +136,7 @@ margin: 0;
 font-style: italic;
 display: flex;
     justify-content: center;
-margin: 0;
+margin-top: 30px;
 }
 
 .both {
@@ -157,22 +156,52 @@ margin: 0;
 font-weight: bolder;
 }
 
-
-
-
-
-
-
-
 /* Part 4 */
+
+.sign-up {
+background-color: #00A9A5;
+color: #F6F5F3;
+border-radius: 5px;
+margin-top: 40px;
+margin-left: 150px;
+margin-right: 150px;
+margin-bottom: 40px;
+max-width: auto;
+display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.inside {
+margin: 20px;
+}
+
+.sign-up p {
+margin: 0px;
+}
+
+.sign-up h4 {
+margin: 0px;
+margin-bottom: 5px;
+}
 
 .sign-up button {
 width: fit-content;
+height: fit-content;
 border-radius: 5px;
+border: 1px white solid;
 padding: 5px;
 margin: 0;
 background-color: #4E8098;
 color: #F6F5F3;
+}
 
+/* Part 5 */
 
+.footer {
+background-color: #0B5351;
+padding: 10px;
+text-align: center;
+color: #F6F5F3;
+font-size: small;
 }
