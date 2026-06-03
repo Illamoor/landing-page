@@ -2,34 +2,25 @@
 
 .page {
  padding: 10px;
-
-
 }
 
-img {
+/*part 1*/
+
+.header img {
 display: flex;
-width: 400px;
-height: 200px;
+height: 292px;
+width: 500px;
 border-radius: 15px;
-border: 2px solid green;
+border: 3px solid #00A9A5;
 padding: 2px;
-background-color: green;
+border-style: dashed;
+
 }
 
 .header {
-background-color: darkblue;
-color: white;
+background-color: #0B5351;
+color: #F6F5F3;
 padding: 0;
-
-}
-
-img {
-display: flex;
-width: 500px;
-border-radius: 15px;
-border: 2px solid green;
-padding: 2px;
-background-color: green;
 }
 
 .top {
@@ -37,15 +28,16 @@ display: flex;
 justify-content: space-between;
 align-items: flex-start;
 width: 100%;
+font-size: 24px;
 }
 
 .top ul {
-    list-style: none;
-    display: flex;
-    gap: 10px;
-    margin: 0;     
-    padding: 5px;    
-
+list-style: none;
+display: flex;
+font-size: 18px;
+gap: 10px;
+margin: 0;     
+padding: 5px;    
 }
 
 .top h4 {
@@ -53,11 +45,107 @@ margin: 0;
 padding: 5px;
 }
 
+.awesome {
+display: flex;
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.awesometxt {
+display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+width: fit-content;
+height: fit-content;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.awesometxt h1 {
+margin: 0;
+font-size: 48px;
+font-weight: 900;
+color: #F6F5F3;
+width: 340px;}
+
+.awesometxt button {
+width: fit-content;
+border-radius: 5px;
+padding: 5px;
+margin: 0;
+background-color: #4E8098;
+color: #F6F5F3;
+}
+
+.awesometxt p {
+width: 300px;
+margin: 0;
+font-size: 18px;
+color: #F6F5F3;
+}
+
+/* Part 2 */
+
+.info h2 {
+display: flex;
+justify-content: center;
+}
+
+img {
+width: 100px;
+height: 100px;
+border-radius: 15px;
+border: 3px solid #00A9A5;
+padding: 2px;
+border-style: dashed;
+}
+
+.images   {
+display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+padding-left: 30px;
+padding-right: 30px;
+}
+
+.loose {
+display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+margin: 0;
+padding-left: 30px;
+padding-right: 30px;
+}
+
+.text p {
+margin: 0;
+width: fit-content;
+margin-top: 5px;
+}
+
+/* Part 3 */
+
+
+
+
+
+
+
+
+
+
+/* Part 4 */
+
 .sign-up button {
-background-color: aqua;
-border: 1px solid black;
+width: fit-content;
+border-radius: 5px;
+padding: 5px;
+margin: 0;
+background-color: #4E8098;
+color: #F6F5F3;
 
 
 }
-
-
